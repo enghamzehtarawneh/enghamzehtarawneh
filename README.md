@@ -10,7 +10,11 @@ Heavy-equipment maintenance manager who builds the software his team uses.
   "Eid": an AI assistant built into the system.
 
 ### الأدوات · Stack
-Python (stdlib + SQLite) · Vanilla JavaScript · Windows installer (Inno Setup) · GitHub Actions
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Windows](https://img.shields.io/badge/Inno_Setup-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### الخبرة الميدانية · Field experience
 صيانة أساطيل Caterpillar (قلابات 777، لوادر، حفارات، حفارات تفجير، مولدات) في مشاريع تعدين.
